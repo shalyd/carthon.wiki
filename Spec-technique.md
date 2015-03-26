@@ -1,10 +1,12 @@
 
-Carte
+Card : carte
 
-State
+State : etat
 
-Desk
+Desk : plateau
 
-Deck
+Deck : main
 
-Stack
+Stack : pioche
+
+Graveyard : defausse
