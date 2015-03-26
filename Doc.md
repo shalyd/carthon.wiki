@@ -1,4 +1,4 @@
-# Différents concepts de carthon :
+# Différents concepts de carthon
 
 ## But :
 
