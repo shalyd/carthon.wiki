@@ -8,8 +8,8 @@ Lorsque l’on pense un concept générique on vérifiera avec des exemples de j
 
 ## Jeux de référence :
 
-smash up
-race for the galaxy
+ smash up
+ race for the galaxy
 
 ##  Instantiation d’un jeu et profil de jeu :
 a la creation d’un jeu, les joueurs pourront créer un nouveau profil de jeu, et ajouter les cartes et customiser les ressources necessaire ( points de vie, etc.) . Ce profil pourra etre sauvegarder pour recréer un jeu de ce type.
