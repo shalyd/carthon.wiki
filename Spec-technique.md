@@ -10,3 +10,5 @@ Deck : main
 Stack : pioche
 
 Graveyard : defausse
+
+Player : joueur
